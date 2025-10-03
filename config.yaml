@@ -1,0 +1,5 @@
+script_path: "C:/Users/Ryo/Documents/auto_update.py"  # 実行したいPythonファイルの絶対パス
+schedule:
+  enabled: true
+  task_name: "AutoExtractTask"
+  time: "08:00"  # 24時間表記
